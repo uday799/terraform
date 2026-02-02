@@ -6,7 +6,12 @@ resource "aws_instance" "this" {
     Name    = local.name
     Purpose = "terraform-locals"
   }
-}
+
+
+  }
+
+
+
 
 resource "aws_security_group" "allow_tls" {
   name        = "allow_tls_6"
